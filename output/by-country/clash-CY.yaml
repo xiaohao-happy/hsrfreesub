@@ -1,0 +1,30 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇾 CY 01 - xiaohe
+  type: vmess
+  server: 2.56.124.160
+  port: 660
+  uuid: 2bd24a45-f845-4ff5-a3a4-4c3e65edb937
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇾 CY 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇾 CY 01 - xiaohe
+rules:
+- MATCH,PROXIES
