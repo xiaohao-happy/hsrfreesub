@@ -6,18 +6,16 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: api.14887277.xyz
+  server: f776ae32.al4.hopnode.icu
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: e777327e-b885-4aba-9a4f-e0d0fc0986fb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bioton-trade.ru
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  reality-opts:
+    public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
+  servername: f776ae32.al4.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: ss
   server: 130.49.189.158
