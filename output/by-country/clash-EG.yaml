@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.83.235.17
 - name: 🇪🇬 EG 02 - xiaohe
   type: ss
   server: 87.83.235.9
@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
